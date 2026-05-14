@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale =1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="JavaScript" href="script.js">
+</head>
+<hr>
+<body>
+    <header>
+        <nav>
+            <h1>Asfiya azman k</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <article>
+                <h2>Hello, I'm asfiya azman </h2>
+                <p>UI/UX Designer | Web Developer | creator </p>
+            </article>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p> I’m a 3rd-year student at marudhar kesari jain college for women - aspiring to become a web developer. I’m passionate about creating interactive 
+                and user-friendly websites while continuously improving my skills. I’ve always loved playing games,
+                 which has sparked my interest in understanding how they are designed and developed. </p>
+
+            <details>
+                <summary>More about me</summary>
+                <p>I’m interested in learning more about graphics and visual design. I’m always eager to improve myself,
+                     explore new skills, and grow both creatively and technically.</p>
+            </details>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Digital Detox App</h3>
+                <p> digital detox is an app that helps to reduce screen time and reconnect with nature </p>
+                <a href="https://www.canva.com/design/DAHIBTvIG8w/RsqKGKWozfdRvQ0rSmN6-g/edit" > digital detox</a>
+            </article>
+            <br> <br>
+            <article>
+                <h3> TO DO list App</h3>
+                <p> a simple beginner friendly to do list to keep track of your task </p>
+                <a href="file:///C:/Users/Ayesha%20Yumna/Desktop/asfiya/index.html/list.html" > digital detox</a>
+            </article>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <ul>
+                <li>HTML</li> 
+                <li>CSS</li> 
+                <li>JavaScript</li> 
+                <li>UI/UX Design</li>
+            </ul>
+        </section>
+<section id="interests">
+    <h2>Other Interests</h2>
+
+    <article class="side-business">
+        <h3>🌹 Bouquet Business</h3>
+        <p>
+            Alongside my design work, I run a small bouquet business where I create 
+            customized floral arrangements for special occasions.
+        </p>
+
+        <figure>
+             <img src="image.jpeg" width="100"> <br><br>
+             <h4> check out my page!</h4>
+            <a href="https://www.instagram.com/blushandblooms__/" > @blushandblooms__</a>    
+        </figure>
+    </article>
+</section>
+<br> <br>
+<hr> 
+<br>
+<h3>Feel free to reach out for collaborations or opportunities! </h3>
+        <section id="contact">
+            <h2>Contact Me</h2>
+           <form onsubmit="return validateForm()">
+
+    <label>Name</label>
+    <input type="text" id="name">
+    <small id="nameError"></small>
+    <br><br>
+
+    <label>Email</label>
+    <input type="text" id="email">
+    <small id="emailError"></small>
+    <br><br>
+
+    <label>Message</label>
+    <textarea id="message"></textarea>
+    <small id="messageError"></small>
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Asfiya | All Rights Reserved</p>
+    </footer>
+
+    <!-- DIALOG (MODERN TAG 🔥) -->
+    <dialog id="hireDialog">
+        <p>Thanks for your interest! Contact me via email.</p>
+        <button onclick="closeDialog()">Close</button>
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
